@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vendas de Sites e Apps | TRAMPUU</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f8f9fa;
+    }
+    .topo {
+      background-color: #0A192F;
+      color: white;
+      padding: 100px 0;
+      text-align: center;
+    }
+    .btn-azul {
+      background-color: #00BFFF;
+      color: white;
+      font-weight: 500;
+    }
+    .btn-azul:hover {
+      background-color: #009ACD;
+    }
+    .texto-azul {
+      color: #0A192F;
+    }
+    .bg-azul {
+      background-color: #0A192F;
+    }
+    .card-custom {
+      background-color: #ffffff;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s;
+    }
+    .card-custom:hover {
+      transform: scale(1.05);
+    }
+    footer {
+      background-color: #1A2238;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-azul">
+      <div class="container">
+        <a class="navbar-brand" href="#">TRAMPUU</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#sobre-nos">Sobre Nós</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#servicos">Serviços</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contato">Contato</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#depoimentos">Depoimentos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="https://www.exemplo.com" target="_blank">Outros Projetos</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Seção Hero -->
+  <section class="topo">
+    <div class="container">
+      <h1 class="display-4 fw-bold" data-aos="fade-up">Transforme seu Negócio com Sites e Apps</h1>
+      <p class="lead mt-3" data-aos="fade-up" data-aos-delay="200">Nós criamos soluções digitais inovadoras, de alta qualidade e focadas em conversão para sua empresa.</p>
+      <a href="#contato" class="btn btn-azul btn-lg mt-4" data-aos="fade-up" data-aos-delay="400">Solicite seu Orçamento</a>
+    </div>
+  </section>
+
+  <!-- Seção Sobre Nós -->
+  <section id="sobre-nos" class="py-5">
+    <div class="container text-center">
+      <h2 class="texto-azul">Quem Somos</h2>
+      <p class="mt-3">Fundada em 2020 em São Paulo, a TRAMPUU é especializada em criar soluções digitais para empresas de todos os portes. Criamos sites, apps e sistemas personalizados que ajudam nossos clientes a se destacar no mercado.</p>
+    </div>
+  </section>
+
+  <!-- Seção Serviços -->
+  <section id="servicos" class="py-5 bg-light text-center">
+    <div class="container">
+      <h2 class="mb-5 texto-azul">Nossos Serviços</h2>
+      <div class="row g-4">
+        <div class="col-md-4" data-aos="flip-left">
+          <div class="card-custom">
+            <h4>Sites Responsivos</h4>
+            <p>Desenvolvemos sites modernos, rápidos e otimizados para dispositivos móveis, com foco na experiência do usuário e conversão.</p>
+            <a href="https://www.exemplo.com" class="btn btn-azul">Saiba Mais</a>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="flip-left" data-aos-delay="200">
+          <div class="card-custom">
+            <h4>Aplicativos</h4>
+            <p>Criamos aplicativos móveis para iOS e Android, com funcionalidades customizadas para seu negócio e integração com seu sistema.</p>
+            <a href="https://www.exemplo.com" class="btn btn-azul">Saiba Mais</a>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="flip-left" data-aos-delay="400">
+          <div class="card-custom">
+            <h4>Sistemas Personalizados</h4>
+            <p>Desenvolvemos sistemas SAAS, plataformas e ferramentas digitais que ajudam sua empresa a automatizar e expandir suas operações.</p>
+            <a href="https://www.exemplo.com" class="btn btn-azul">Saiba Mais</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção Depoimentos -->
+  <section id="depoimentos" class="py-5 bg-azul text-white text-center">
+    <div class="container">
+      <h2 class="mb-4">O que nossos clientes dizem</h2>
+      <div id="carouselDepoimentos" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <p>"A TRAMPUU transformou nossa presença digital e aumentou nossas vendas!"</p>
+            <footer class="blockquote-footer text-white">Cliente A, Empresa X</footer>
+          </div>
+          <div class="carousel-item">
+            <p>"O site ficou incrível! Super profissional e fácil de navegar."</p>
+            <footer class="blockquote-footer text-white">Cliente B, Empresa Y</footer>
+          </div>
+          <div class="carousel-item">
+            <p>"Desenvolver o app com a TRAMPUU foi uma experiência fantástica. Muito ágeis e eficientes."</p>
+            <footer class="blockquote-footer text-white">Cliente C, Empresa Z</footer>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselDepoimentos" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselDepoimentos" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção Contato -->
+  <section id="contato" class="py-5">
+    <div class="container text-center">
+      <h2 class="mb-4 texto-azul">Entre em Contato</h2>
+      <form action="form.php" method="POST">
+        <div class="row">
+          <div class="col-md-6">
+            <input type="text" class="form-control" name="nome" placeholder="Seu nome" required>
+          </div>
+          <div class="col-md-6">
+            <input type="email" class="form-control" name="email" placeholder="Seu e-mail" required>
+          </div>
+        </div>
+        <textarea class="form-control mt-3" name="mensagem" placeholder="Mensagem" rows="4" required></textarea>
+        <button type="submit" class="btn btn-azul btn-lg mt-4">Enviar Mensagem</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 TRAMPUU - Soluções Digitais. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+</html>
